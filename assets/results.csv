@@ -1,0 +1,175 @@
+source,simulator,model,panel,simulator_steps,method,measure,unit,value
+Main table,HUGSIM,UniAD,Overall,,Base,HD-Score,points,15.70
+Main table,HUGSIM,UniAD,Overall,120000,SPAR,HD-Score,points,21.75
+Main table,HUGSIM,LTF,Overall,,Base,HD-Score,points,23.16
+Main table,HUGSIM,LTF,Overall,120000,SPAR,HD-Score,points,27.94
+Main table,HUGSIM,SparseDrive-V2,Overall,,Base,HD-Score,points,25.41
+Main table,HUGSIM,SparseDrive-V2,Overall,120000,SPAR,HD-Score,points,34.78
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,SPAR,HD-Score,points,27.47
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,SPAR,HD-Score,points,34.68
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,SPAR,HD-Score,points,33.54
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,SPAR,HD-Score,points,34.34
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,SPAR,HD-Score,points,34.78
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,SPAR,HD-Score,points,34.30
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,SPAR,HD-Score,points,34.27
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,SPAR,HD-Score,points,33.64
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,SPAR,HD-Score,points,32.25
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,SPAR,Completion rate,percent,18.81
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,SPAR,Completion rate,percent,22.71
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,SPAR,Completion rate,percent,20.87
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,SPAR,Completion rate,percent,20.41
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,SPAR,Completion rate,percent,23.39
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,SPAR,Completion rate,percent,23.17
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,SPAR,Completion rate,percent,23.17
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,SPAR,Completion rate,percent,23.39
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,SPAR,Completion rate,percent,23.85
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,SPAR,Collision rate,percent,72.25
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,SPAR,Collision rate,percent,68.12
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,SPAR,Collision rate,percent,68.35
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,SPAR,Collision rate,percent,68.58
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,SPAR,Collision rate,percent,66.74
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,SPAR,Collision rate,percent,67.89
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,SPAR,Collision rate,percent,67.43
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,SPAR,Collision rate,percent,66.51
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,SPAR,Collision rate,percent,66.74
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,SFT,HD-Score,points,27.83
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,SFT,HD-Score,points,31.04
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,SFT,HD-Score,points,29.22
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,SFT,HD-Score,points,28.42
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,SFT,HD-Score,points,29.58
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,SFT,HD-Score,points,30.96
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,SFT,HD-Score,points,29.26
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,SFT,HD-Score,points,30.55
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,SFT,HD-Score,points,29.02
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,SFT,Completion rate,percent,19.80
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,SFT,Completion rate,percent,21.33
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,SFT,Completion rate,percent,19.65
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,SFT,Completion rate,percent,19.27
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,SFT,Completion rate,percent,20.49
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,SFT,Completion rate,percent,23.01
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,SFT,Completion rate,percent,20.87
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,SFT,Completion rate,percent,23.01
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,SFT,Completion rate,percent,21.79
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,SFT,Collision rate,percent,72.55
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,SFT,Collision rate,percent,71.41
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,SFT,Collision rate,percent,73.24
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,SFT,Collision rate,percent,74.16
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,SFT,Collision rate,percent,72.40
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,SFT,Collision rate,percent,69.34
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,SFT,Collision rate,percent,71.87
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,SFT,Collision rate,percent,69.34
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,SFT,Collision rate,percent,71.33
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,PPO,HD-Score,points,26.74
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,PPO,HD-Score,points,27.73
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,PPO,HD-Score,points,29.09
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,PPO,HD-Score,points,30.23
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,PPO,HD-Score,points,31.03
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,PPO,HD-Score,points,32.20
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,PPO,HD-Score,points,30.70
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,PPO,HD-Score,points,30.21
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,PPO,HD-Score,points,32.11
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,PPO,Completion rate,percent,18.58
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,PPO,Completion rate,percent,18.81
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,PPO,Completion rate,percent,20.64
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,PPO,Completion rate,percent,21.64
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,PPO,Completion rate,percent,21.87
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,PPO,Completion rate,percent,22.86
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,PPO,Completion rate,percent,22.40
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,PPO,Completion rate,percent,22.09
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,PPO,Completion rate,percent,23.47
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,PPO,Collision rate,percent,73.55
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,PPO,Collision rate,percent,72.71
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,PPO,Collision rate,percent,70.87
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,PPO,Collision rate,percent,69.88
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,PPO,Collision rate,percent,69.42
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,PPO,Collision rate,percent,68.04
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,PPO,Collision rate,percent,68.88
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,PPO,Collision rate,percent,69.04
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,PPO,Collision rate,percent,67.51
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,PPO + SFT,HD-Score,points,24.45
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,PPO + SFT,HD-Score,points,25.99
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,PPO + SFT,HD-Score,points,28.18
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,PPO + SFT,HD-Score,points,30.43
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,PPO + SFT,HD-Score,points,28.94
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,PPO + SFT,HD-Score,points,32.01
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,PPO + SFT,HD-Score,points,34.15
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,PPO + SFT,HD-Score,points,31.97
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,PPO + SFT,HD-Score,points,33.79
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,PPO + SFT,Completion rate,percent,19.27
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,PPO + SFT,Completion rate,percent,21.02
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,PPO + SFT,Completion rate,percent,22.48
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,PPO + SFT,Completion rate,percent,22.71
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,PPO + SFT,Completion rate,percent,22.17
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,PPO + SFT,Completion rate,percent,22.17
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,PPO + SFT,Completion rate,percent,23.55
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,PPO + SFT,Completion rate,percent,23.55
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,PPO + SFT,Completion rate,percent,24.69
+Figure 5,HUGSIM,SparseDrive-V2,Overall,20000,PPO + SFT,Collision rate,percent,75.00
+Figure 5,HUGSIM,SparseDrive-V2,Overall,40000,PPO + SFT,Collision rate,percent,72.71
+Figure 5,HUGSIM,SparseDrive-V2,Overall,60000,PPO + SFT,Collision rate,percent,68.58
+Figure 5,HUGSIM,SparseDrive-V2,Overall,90000,PPO + SFT,Collision rate,percent,67.89
+Figure 5,HUGSIM,SparseDrive-V2,Overall,120000,PPO + SFT,Collision rate,percent,69.27
+Figure 5,HUGSIM,SparseDrive-V2,Overall,150000,PPO + SFT,Collision rate,percent,66.06
+Figure 5,HUGSIM,SparseDrive-V2,Overall,180000,PPO + SFT,Collision rate,percent,66.51
+Figure 5,HUGSIM,SparseDrive-V2,Overall,210000,PPO + SFT,Collision rate,percent,68.12
+Figure 5,HUGSIM,SparseDrive-V2,Overall,240000,PPO + SFT,Collision rate,percent,65.37
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,,Base,HD-Score,points,33.08
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,SFT,HD-Score gain vs. Base,points,14.69
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,RF++,HD-Score gain vs. Base,points,3.10
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,PPO,HD-Score gain vs. Base,points,10.96
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,RF++ + SFT,HD-Score gain vs. Base,points,5.92
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,PPO + SFT,HD-Score gain vs. Base,points,6.36
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,SPAR-MC,HD-Score gain vs. Base,points,18.57
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,SPAR,HD-Score gain vs. Base,points,15.63
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,,Base,Collision rate,percent,61.67
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,SFT,Collision rate reduction vs. Base,percentage points,6.11
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,RF++,Collision rate reduction vs. Base,percentage points,2.22
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,PPO,Collision rate reduction vs. Base,percentage points,12.22
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,RF++ + SFT,Collision rate reduction vs. Base,percentage points,6.67
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,PPO + SFT,Collision rate reduction vs. Base,percentage points,10.00
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,SPAR-MC,Collision rate reduction vs. Base,percentage points,10.00
+Figure 4,HUGSIM,SparseDrive-V2,Train-60,120000,SPAR,Collision rate reduction vs. Base,percentage points,16.67
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,,Base,HD-Score,points,35.63
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,SFT,HD-Score gain vs. Base,points,4.75
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,RF++,HD-Score gain vs. Base,points,-0.54
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,PPO,HD-Score gain vs. Base,points,2.41
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,RF++ + SFT,HD-Score gain vs. Base,points,1.29
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,PPO + SFT,HD-Score gain vs. Base,points,1.21
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,SPAR-MC,HD-Score gain vs. Base,points,6.83
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,SPAR,HD-Score gain vs. Base,points,7.58
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,,Base,Collision rate,percent,48.81
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,SFT,Collision rate reduction vs. Base,percentage points,-8.33
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,RF++,Collision rate reduction vs. Base,percentage points,1.19
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,PPO,Collision rate reduction vs. Base,percentage points,1.19
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,RF++ + SFT,Collision rate reduction vs. Base,percentage points,-1.19
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,PPO + SFT,Collision rate reduction vs. Base,percentage points,-1.19
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,SPAR-MC,Collision rate reduction vs. Base,percentage points,5.95
+Figure 4,HUGSIM,SparseDrive-V2,In-domain-28,120000,SPAR,Collision rate reduction vs. Base,percentage points,-1.19
+Figure 4,HUGSIM,SparseDrive-V2,External-348,,Base,HD-Score,points,23.27
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,SFT,HD-Score gain vs. Base,points,2.30
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,RF++,HD-Score gain vs. Base,points,0.54
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,PPO,HD-Score gain vs. Base,points,4.95
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,RF++ + SFT,HD-Score gain vs. Base,points,2.82
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,PPO + SFT,HD-Score gain vs. Base,points,3.23
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,SPAR-MC,HD-Score gain vs. Base,points,7.88
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,SPAR,HD-Score gain vs. Base,points,8.43
+Figure 4,HUGSIM,SparseDrive-V2,External-348,,Base,Collision rate,percent,79.60
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,SFT,Collision rate reduction vs. Base,percentage points,3.07
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,RF++,Collision rate reduction vs. Base,percentage points,0.57
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,PPO,Collision rate reduction vs. Base,percentage points,4.98
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,RF++ + SFT,Collision rate reduction vs. Base,percentage points,2.87
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,PPO + SFT,Collision rate reduction vs. Base,percentage points,5.75
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,SPAR-MC,Collision rate reduction vs. Base,percentage points,6.32
+Figure 4,HUGSIM,SparseDrive-V2,External-348,120000,SPAR,Collision rate reduction vs. Base,percentage points,7.76
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,Base,Score,scaled by 100,23.86
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,Base,Pass,scaled by 100,50.39
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,Base,Collision,scaled by 100,29.06
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,Base,Off-Road,scaled by 100,31.05
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,PPO,Score,scaled by 100,27.61
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,PPO,Pass,scaled by 100,55.69
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,PPO,Collision,scaled by 100,28.29
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,PPO,Off-Road,scaled by 100,29.17
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,SPAR,Score,scaled by 100,27.98
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,SPAR,Pass,scaled by 100,53.81
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,SPAR,Collision,scaled by 100,24.97
+Cross-simulator table,AlpaSim,SparseDrive-V2,905 scenarios,,SPAR,Off-Road,scaled by 100,32.27

@@ -1,0 +1,148 @@
+/* Section rhythm and interaction states for the paper walkthrough */
+@media(min-width:951px){
+  nav{gap:clamp(18px,2.2vw,44px);left:48%}
+  nav a{white-space:nowrap}
+  .hero{height:clamp(500px,39vw,748px)}
+  .hero-copy{padding-top:clamp(28px,2.24vw,47px)}
+  .valley{object-position:50% 47%}
+  .wordmark{font-size:clamp(96px,8.5vw,166px)}
+  .subtitle{font-size:clamp(31px,2.65vw,50px);margin-top:1.74vw}
+  .hero-actions{margin-top:1.44vw}
+  .hero .btn{height:48px;font-size:15px}
+}
+@media(min-width:1770px){.hero{height:min(39vw,860px)}}
+@media(min-width:951px) and (max-width:1150px){
+  nav a{font-size:14px}nav{gap:17px}
+  .nav-wrap{padding-inline:3.5%}
+  .hero-copy{padding-top:38px}
+}
+@media(min-width:761px) and (max-width:950px){
+  .nav-wrap{padding:0 2.2%}
+  .brand img{width:28px}.brand{font-size:21px}
+  .tools{gap:12px}.tools .paper{height:34px;padding:0 12px}
+  nav a{white-space:nowrap;font-size:13px}nav{gap:14px;left:47%}
+  .tools .paper .out,#lang svg{display:none}
+  .hero{height:495px}.hero-copy{padding-top:26px}
+}
+#intro{padding-top:62px;padding-bottom:74px}
+#intro .lead{margin-bottom:28px}
+#intro .explain{padding:20px 0 25px;min-height:116px}
+#intro .explain h3{font-size:clamp(25px,2.3vw,34px)}
+#intro .transport{padding-block:20px}
+.story-caption{display:grid}
+.story-caption>*{grid-area:1/1}
+#thesis{visibility:hidden;font:500 clamp(25px,2.55vw,40px)/1.12 var(--serif);letter-spacing:-.025em;text-align:center;align-self:center;margin:0 34px;border-top:1px solid #eeeaf1;padding:22px 0 18px;text-wrap:balance}
+.story-caption:has(.revealed) .explain{visibility:hidden}
+#thesis.revealed{visibility:visible;animation:arrive .53s both}
+#thesis:lang(zh){font-weight:600;line-height:1.45}
+#method,#citation{background:#f8f5f0;border-block:1px solid #eee8e1}
+#method .lead{max-width:1060px;margin-bottom:32px}
+#method .lead h2:lang(en){font-size:clamp(36px,4vw,56px)}
+#method .method-intro{max-width:960px;margin-top:14px;text-wrap:balance}
+#method .method-note{font-size:14px;color:#706c7b;line-height:1.55;font-style:italic;text-wrap:pretty}
+#method .method-note:lang(zh){font-style:normal}
+#method .chart-head{gap:8px;line-height:1.35}
+#method .chart-head small{flex:none}
+#method .prose p{text-wrap:pretty}
+.sample-detail{margin:0 0 17px;font-size:14px;color:var(--muted)}
+.sample-detail summary{display:flex;gap:10px;align-items:center;cursor:pointer;line-height:1.4;list-style:none}
+.sample-detail summary::-webkit-details-marker{display:none}
+.sample-detail summary::after{content:"";width:7px;height:7px;flex:none;border:solid var(--purple);border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);margin-right:3px}
+.sample-detail[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.sample-detail summary:hover{color:var(--purple)}
+#c-probability{font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--purple);margin-left:auto}
+.sample-detail .correction{padding:10px 0 0;font-size:13px}
+.method-paper{padding:12px 12px 0;background:white;border-radius:19px;border:1px solid #e6dfd8}
+.paper-figure{position:relative;isolation:isolate}
+.paper-figure img{width:100%}
+.figure-expand{position:absolute;inset:0 0 51%;cursor:zoom-in}
+.paper-zones{position:absolute;inset:48.6% .5% 2.6%;display:grid;grid-template-columns:33.2fr 32.5fr 33.4fr;gap:.55%}
+.paper-zones button{border-radius:min(1.8vw,20px);transition:background .32s,box-shadow .32s}
+.chosen .paper-zones button:not(.target){background:#fffdfbe0}
+.chosen .paper-zones .target,.paper-zones button:hover{box-shadow:inset 0 0 0 2px var(--purple),0 3px 12px #3f205e11}
+.chosen .paper-zones button:hover{background:transparent}
+.method-paper figcaption,.flow-foot,.citation-block>div{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.method-paper figcaption{margin:3px 10px 13px;font-size:14px;color:var(--muted)}
+.method-paper figcaption button{flex-shrink:0}
+.method-choices{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.method-choices button{padding:16px 20px;background:#fffdf9;display:flex;align-items:center;text-align:left;gap:16px;border:1px solid #ded7cf;border-radius:13px;font-weight:600;font-size:clamp(15px,1.4vw,18px);text-wrap:balance}
+.method-choices b{font:500 italic 28px/1 var(--serif);opacity:.75;padding-top:5px}
+.method-choices button:hover{border-color:#9f84bb}
+.method-choices button[aria-selected=true]{color:white;background:#6f508c;border-color:transparent;box-shadow:0 6px 14px #6f508c14}
+#method .detail{margin:48px auto 0;gap:6%;min-height:460px;animation:arrive .36s both}
+.prose h3{font-size:clamp(38px,3.7vw,54px)}
+.prose h3:lang(zh){font-size:clamp(30px,3.2vw,44px)}
+.training-visual{background:white;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 8px 22px #30204005}
+.backflow{display:block;width:100%;margin:28px 0 18px}
+.flow-foot{border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:var(--muted)}
+#advantage{width:fit-content;margin:auto}
+#advantage button{font-size:14px;padding:10px 14px}
+#policy-bars{display:grid;grid-template-columns:repeat(4,1fr);height:194px;margin:18px auto 26px;text-align:center}
+#policy-bars>div>div{height:160px;display:flex;gap:5px;justify-content:center;align-items:end;border-bottom:1px solid var(--line)}
+#policy-bars i{border-radius:5px 5px 0 0;background:#79a1bd;width:24%;transition:height .65s}
+#policy-bars i+i{background:#805ba4}
+#policy-bars strong{font-size:14px}
+#policy-bars>div:nth-child(3){color:var(--purple);background:#f6f3fa;border-radius:6px}
+#citation .wrap{max-width:860px}
+#citation .lead{margin-bottom:22px}
+#citation .lead #authors{margin-top:22px}
+#citation .lead #affiliations{margin-top:0;font-size:15px}
+.resource-strip{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.resource-strip .btn{height:44px;font-size:15px;padding:0 20px}
+.resource-strip .btn[aria-disabled]{cursor:default;box-shadow:none;color:#655c67;transform:none;background:transparent;border-color:var(--line)}
+.resource-strip small{font-size:12px;font-weight:400;color:#706b75}
+.citation-block{margin-top:35px;background:#fffdfb;border:1px solid #e5dfdb;border-radius:18px;padding:24px 28px}
+.citation-block pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 Consolas,monospace;color:#533d6c;padding-block:16px;border-block:1px solid var(--line)}
+.citation-block small{color:var(--muted)}
+.citation-block small:empty{display:none}
+@media(max-width:850px){
+  #method .detail{gap:5%;min-height:0}
+  .training-visual{padding:20px}
+  .method-choices button{padding:14px 12px;gap:10px;font-size:14px}
+  #advantage button{font-size:12px}
+  .sample-detail summary{gap:6px;font-size:13px}
+}
+@media(max-width:760px){
+  .hero{height:500px}.hero-copy{padding-top:39px}
+  #intro{padding:44px 0 55px}#intro .transport{padding-block:12px}
+  #intro .explain{min-height:133px}
+  #thesis{margin:0 16px;font-size:clamp(22px,5.8vw,32px)}
+  #thesis br{display:none}
+  #intro .fig-links{flex-direction:row;align-items:center}
+  #method .detail{gap:25px;margin-top:30px}
+  #method .method-note{font-size:13px}
+  .flow-foot{gap:8px;line-height:1.4}
+  .flow-foot button{flex-shrink:0}
+  #signal-state{text-align:right}
+  .method-paper{padding:6px 6px 0;border-radius:12px}
+  .method-paper figcaption{font-size:12px;margin:6px 6px 10px}
+  .method-choices{gap:6px;margin-top:15px}
+  .method-choices button{flex-direction:column;gap:5px;text-align:center;font-size:13px;line-height:1.25;padding:8px;overflow-wrap:anywhere}
+  .method-choices b{font-size:20px}
+  .prose h3{font-size:35px}
+  .prose p:not(.kicker){margin-top:13px}
+  .resource-strip{gap:6px}
+  .resource-strip .btn{padding:0 11px;height:39px;font-size:13px;gap:5px}
+  .citation-block{padding:18px}
+  .resource-strip small{font-size:11px}
+}
+@media(max-width:550px){
+  .hero{height:487px}.hero-copy{padding-top:38px}
+  .hero .valley{object-position:35% bottom}
+  #intro .explain{min-height:136px}
+  #intro .step-list button{font-size:12px}
+  .method-choices{grid-template-columns:1fr}
+  .method-choices button{flex-direction:row;gap:11px;padding:8px 12px;text-align:left;min-height:44px;font-size:13.5px}
+  .method-choices b{font-size:19px}
+  .flow-foot{font-size:12px}
+  #advantage button{padding:9px}
+  #thesis:lang(zh){font-size:23px}
+  #thesis:lang(zh) br{display:block}
+  .resource-strip .btn{font-size:12px}
+  .resource-strip .btn .out{display:none}
+}
+@media(max-width:380px){
+  #intro .step-list button{font-size:11px}
+  .resource-strip .btn{padding-inline:9px}
+  .method-choices button{font-size:12px}
+}
